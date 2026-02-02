@@ -1,0 +1,5 @@
+boto3
+spacy==3.7.2
+numpy==1.26.4
+requests-toolbelt==0.10.1
+pt_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/pt_core_news_sm-3.7.0/pt_core_news_sm-3.7.0.tar.gz
